@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact &amp; Booking — AU Event Planner &amp; Fireworks</title>
+  <meta name="description" content="Book AU Event Planner &amp; Fireworks for weddings, cold-pyro entries, mandaps, and decor in Pipliya Vishniya &amp; Malhargarh. Call or WhatsApp Umesh Patidar (7000311417).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/au-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="index.html" aria-label="AU Event Planner &amp; Fireworks Home">
+        <img class="logo-mark" src="assets/au-logo.png" alt="AU Event Planner logo">
+        <span class="logo-text">
+          <span class="logo-title">AU Event Planner</span>
+          <span class="logo-sub">&amp; Fireworks</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html" class="nav-cta" aria-current="page">Book an Event</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero__inner">
+          <p class="eyebrow">Contact &amp; Booking</p>
+          <h1>Check Date Availability &amp; Get a Quote</h1>
+          <p>Reach out directly by phone or WhatsApp, or fill in your event details below to send us a pre-filled WhatsApp inquiry in one tap.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="contact-layout">
+          <aside class="contact-card" aria-label="Direct contact information">
+            <p class="eyebrow">Direct Contacts</p>
+            <h2 style="font-size: 1.75rem;">AU Event Planner &amp; Fireworks</h2>
+            <ul class="contact-list">
+              <li>
+                <strong>Call / Booking Desk — Umesh Patidar</strong>
+                <a href="tel:+917000311417">+91 70003 11417</a>
+              </li>
+              <li>
+                <strong>Location</strong>
+                <span>Pipliya Vishniya, Malhargarh (Madhya Pradesh)</span>
+              </li>
+              <li>
+                <strong>Instagram</strong>
+                <a href="https://www.instagram.com/au_event_planner" target="_blank" rel="noopener noreferrer">@au_event_planner</a>
+              </li>
+            </ul>
+
+            <div style="display: flex; flex-direction: column; gap: 0.7rem; margin-block-start: 2rem;">
+              <a href="tel:+917000311417" class="btn btn--navy">Call Umesh Patidar (+91 70003 11417)</a>
+              <a href="https://wa.me/917000311417?text=Hello%20Umesh%2C%20I%20would%20like%20to%20inquire%20about%20AU%20Event%20Planner%20%26%20Fireworks." class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp Umesh (7000311417)</a>
+            </div>
+          </aside>
+
+          <div class="form-card">
+            <p class="eyebrow">Booking Inquiry</p>
+            <h2 style="font-size: 1.75rem; margin-block-end: 1.5rem;">Tell Us About Your Event</h2>
+
+            <form id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" required autocomplete="name" minlength="2" data-error="name-error" placeholder="e.g. Rahul Sharma">
+                  <div id="name-error" class="error-msg">
+                    <span role="img" aria-label="Error">!</span> Please enter your full name.
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="phone">Phone / WhatsApp Number</label>
+                  <span id="phone-hint" class="hint">10-digit mobile number</span>
+                  <input type="tel" id="phone" name="phone" required autocomplete="tel" pattern="[0-9+\s\-]{10,15}" aria-describedby="phone-hint" data-error="phone-error" placeholder="e.g. 9876543210">
+                  <div id="phone-error" class="error-msg">
+                    <span role="img" aria-label="Error">!</span> Enter a valid 10-digit phone number.
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="event-date">Event Date</label>
+                  <input type="date" id="event-date" name="event-date">
+                </div>
+
+                <div class="field">
+                  <label for="location">Venue / Town</label>
+                  <input type="text" id="location" name="location" required data-error="location-error" placeholder="e.g. Malhargarh">
+                  <div id="location-error" class="error-msg">
+                    <span role="img" aria-label="Error">!</span> Please enter the venue or town.
+                  </div>
+                </div>
+
+                <div class="field field--full">
+                  <label for="service">Service Needed</label>
+                  <select id="service" name="service" required data-error="service-error">
+                    <option value="">Select a service...</option>
+                    <option value="Cold Pyro & Fireworks Entry">Cold Pyro &amp; Fireworks Entry</option>
+                    <option value="Smoke / Balloon / Confetti Entry">Smoke / Balloon / Confetti Entry</option>
+                    <option value="Floral Aisle & Grand Arch">Floral Aisle &amp; Grand Arch</option>
+                    <option value="Wedding Mandap & Stage Decor">Wedding Mandap &amp; Stage Decor</option>
+                    <option value="Haldi & Mehendi Setup">Haldi &amp; Mehendi Setup</option>
+                    <option value="Complete Wedding Package">Complete Wedding Package</option>
+                  </select>
+                  <div id="service-error" class="error-msg">
+                    <span role="img" aria-label="Error">!</span> Please choose a service.
+                  </div>
+                </div>
+
+                <div class="field field--full">
+                  <label for="details">Additional Details (Optional)</label>
+                  <textarea id="details" name="details" placeholder="Share your preferred color theme, indoor/outdoor venue notes, or questions..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--primary">Send Inquiry via WhatsApp</button>
+                <button type="reset" class="btn btn--outline">Clear Form</button>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section--white" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Common Questions</p>
+          <h2 id="faq-heading" class="section-title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="accordion">
+          <details>
+            <summary>How early should we book for wedding dates?</summary>
+            <div class="accordion__body">
+              <p>During peak wedding season, we recommend booking at least 3–6 weeks in advance to lock in your preferred dates, floral setups, and cold-pyro inventory.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Are cold-pyro sparklers safe for indoor venues?</summary>
+            <div class="accordion__body">
+              <p>Cold-pyro units produce low-temperature, low-smoke sparks designed for stage and entry cues. We always inspect ceiling height and guest spacing before setting up indoors or outdoors.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Do you travel outside Pipliya Vishniya and Malhargarh?</summary>
+            <div class="accordion__body">
+              <p>Yes, we regularly cover weddings and celebrations across Malhargarh and nearby towns and villages. Share your venue location when requesting a quote.</p>
+            </div>
+          </details>
+          <details>
+            <summary>Can we customize colors and combine multiple services?</summary>
+            <div class="accordion__body">
+              <p>Absolutely. You can book just a bridal entry effect pack or combine mandap decor, floral aisles, Haldi/Mehendi backdrops, lighting, and fireworks into one custom package.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="site-logo" href="index.html">
+            <img class="logo-mark" src="assets/au-logo.png" alt="AU Event Planner logo">
+            <span class="logo-text">
+              <span class="logo-title">AU Event Planner</span>
+              <span class="logo-sub">&amp; Fireworks</span>
+            </span>
+          </a>
+          <p>Thoughtfully crafted wedding entries, floral decor, mandaps, lighting, and cold-pyro fireworks serving Pipliya Vishniya, Malhargarh &amp; surrounding areas.</p>
+        </div>
+        <div>
+          <h3>Pages</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services &amp; Packages</a></li>
+            <li><a href="gallery.html">Portfolio Gallery</a></li>
+            <li><a href="contact.html">Contact &amp; Booking</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#pyro">Cold Pyro &amp; Fireworks</a></li>
+            <li><a href="services.html#floral">Floral Aisles &amp; Arches</a></li>
+            <li><a href="services.html#mandap">Mandap &amp; Stage Decor</a></li>
+            <li><a href="services.html#haldi">Haldi &amp; Mehendi Setups</a></li>
+            <li><a href="services.html#effects">Smoke, Balloon &amp; Confetti</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul class="footer-links">
+            <li>Pipliya Vishniya, Malhargarh (MP)</li>
+            <li><a href="tel:+917000311417">Call: +91 70003 11417 (Umesh Patidar)</a></li>
+            <li><a href="https://www.instagram.com/au_event_planner" target="_blank" rel="noopener noreferrer">Instagram: @au_event_planner</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> AU Event Planner &amp; Fireworks. All rights reserved.</span>
+        <span>Pipliya Vishniya, Malhargarh</span>
+      </div>
+    </div>
+  </footer>
+  <nav class="mobile-bar" aria-label="Quick booking actions">
+    <a href="tel:+917000311417" class="btn btn--navy">Call Umesh</a>
+    <a href="https://wa.me/917000311417?text=Hello%20Umesh%2C%20I%20would%20like%20to%20book%20AU%20Event%20Planner%20%26%20Fireworks." class="btn btn--whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp Book</a>
+  </nav>
+</body>
+</html>

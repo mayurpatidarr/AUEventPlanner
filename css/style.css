@@ -521,6 +521,13 @@ ul {
   padding: 0.65rem 1.35rem;
 }
 
+.site-header.is-wide .site-menu a.nav-cta[aria-current="page"],
+.site-header.is-wide .site-menu .nav-cta[aria-current="page"] {
+  background: var(--crimson);
+  color: var(--white);
+  box-shadow: none;
+}
+
 .site-header.is-wide .site-menu .nav-cta[aria-current="page"]::after {
   display: none;
 }

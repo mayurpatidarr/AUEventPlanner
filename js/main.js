@@ -261,7 +261,7 @@
       const location = String(data.get('location') || '').trim();
       const service = String(data.get('service') || '').trim();
       const details = String(data.get('details') || '').trim();
-      const recipient = '917000311417';
+      const recipient = String(data.get('recipient') || '917000311417');
 
       const message = [
         `Hello AU Event Planner & Fireworks!`,
